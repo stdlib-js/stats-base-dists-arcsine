@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-07)
+## Unreleased (2026-12-18)
 
 <section class="features">
 
@@ -34,6 +34,17 @@ This release closes the following issue:
 
 <details>
 
+-   [`619e10f`](https://github.com/stdlib-js/stdlib/commit/619e10f86813acacefc5467d10e3c6be2bb8d521) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`75382b3`](https://github.com/stdlib-js/stdlib/commit/75382b370f012e8d083292e07a4942eb865f6c0d) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`9c3df39`](https://github.com/stdlib-js/stdlib/commit/9c3df39b538b735a156713bf842b66e30c9fc353) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
+-   [`73b9ce4`](https://github.com/stdlib-js/stdlib/commit/73b9ce42fd124d608cf49d7df4c79e18c7f2705a) - **docs:** fix README equations in `stats/base/dists/arcsine` [(#16225)](https://github.com/stdlib-js/stdlib/pull/16225) _(by Prashant Kumar Yadav)_
+-   [`723feb5`](https://github.com/stdlib-js/stdlib/commit/723feb5a718b6014336fd5ab4ea2f3f2b5f66a08) - **refactor:** use `constants/float64/nan` in `stats/base/dists/arcsine/quantile` [(#16974)](https://github.com/stdlib-js/stdlib/pull/16974) _(by Debojit Dey)_
+-   [`238ed7c`](https://github.com/stdlib-js/stdlib/commit/238ed7c9d67672b94fd19a3368b6ee56e711fe09) - **refactor:** use `constants/float64/nan` in `stats/base/dists/arcsine/logpdf` [(#16933)](https://github.com/stdlib-js/stdlib/pull/16933) _(by Debojit Dey)_
+-   [`7e97299`](https://github.com/stdlib-js/stdlib/commit/7e97299bd5c30fe9896bb7986039939509b32219) - **refactor:** use `constants/float64/nan` in `stats/base/dists/arcsine/logcdf` [(#16946)](https://github.com/stdlib-js/stdlib/pull/16946) _(by Debojit Dey)_
+-   [`cfb52ac`](https://github.com/stdlib-js/stdlib/commit/cfb52ac471feab8c015831e8e561b09227606163) - **refactor:** use `constants/float64/nan` in `stats/base/dists/arcsine/pdf` [(#16901)](https://github.com/stdlib-js/stdlib/pull/16901) _(by Debojit Dey)_
+-   [`91b625b`](https://github.com/stdlib-js/stdlib/commit/91b625b62ee0a0331e9599434e06a8bda5d69ca7) - **refactor:** use `constants/float64/nan` in `stats/base/dists/arcsine/cdf` [(#16903)](https://github.com/stdlib-js/stdlib/pull/16903) _(by Debojit Dey)_
+-   [`57d0f4c`](https://github.com/stdlib-js/stdlib/commit/57d0f4c178c6641d073993314cc0ba76064ebd95) - **refactor:** use `constants/float64/nan` in `stats/base/dists/arcsine/variance` [(#16907)](https://github.com/stdlib-js/stdlib/pull/16907) _(by Chirag Anand)_
+-   [`ea230ca`](https://github.com/stdlib-js/stdlib/commit/ea230caedde5721c6bde89a9ef15318eba8a495c) - **refactor:** use `constants/float64/nan` in `stats/base/dists/arcsine/mean` [(#16840)](https://github.com/stdlib-js/stdlib/pull/16840) _(by sainisaransh15-alt)_
 -   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`7d2cca4`](https://github.com/stdlib-js/stdlib/commit/7d2cca43f33dd41f2e520231e4a345eb691f6361) - **test:** migrate `stats/base/dists/arcsine/quantile` to ULP-based assertions [(#15082)](https://github.com/stdlib-js/stdlib/pull/15082) _(by Aryan kumar)_
 -   [`9564d60`](https://github.com/stdlib-js/stdlib/commit/9564d6079f44eb1b38a45203f23acd4776751f18) - **test:** migrate `stats/base/dists/arcsine/stdev` to ULP-based assertions [(#15051)](https://github.com/stdlib-js/stdlib/pull/15051) _(by Aryan kumar)_
@@ -73,15 +84,19 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 7 people contributed to this release. Thank you to the following contributors:
+A total of 11 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan kumar
 -   Athan Reines
+-   Chirag Anand
+-   Debojit Dey
 -   Jannatul Mawa
 -   Karan Anand
 -   Mohamed Mohey
 -   Philipp Burckhardt
+-   Prashant Kumar Yadav
 -   anee3
+-   sainisaransh15-alt
 
 </section>
 
